@@ -1,0 +1,46 @@
+# 第一章：创建一个 Truffle 项目
+
+来源：[OpenZeppelin - Setting up a new project](https://docs.openzeppelin.com/learn/setting-up-a-node-project)
+
+## 1. 学习思路
+
+这一部分，主要是学习如何搭建一个 Truffle 项目的环境，主要思路如下：
+
+1. 搭建编程环境（node.js）。
+2. 初始化 Truffle 环境。
+3. 更新至代码仓库。
+
+## 2. 具体步骤
+
+执行以上两点思路时，具体操作如下：
+
+1. 打开 VSCode.
+2. 创建项目文件：依次执行以下命令 `git clone <仓库地址>` 和 `cd OpenZepplin-Learning`.
+3. 检查 node 是否成功安装：输入命令 `node --version`，返回 `v16.17.0`.
+4. 初始化 Truffle: 输入命令 `npx truffle init` 自动安装 truffle 依赖包并初始化。
+5. 执行 git 系列命令
+
+### 2.2 git 系列命令
+
+git 系列命令可以参考 [git 手册](https://docs.github.com/en/get-started/using-git/about-git)，很好理解。在这一场景中，我使用的 git 命令如下:
+
+1. git clone <仓库地址>：克隆仓库。
+2. git add .  暂存更改的文件。
+3. git config --global user.name "<用户名>" 设置用户名
+4. git config --global user.email <邮箱名> 设置邮箱名
+5. git commit 保存所有暂存的文件，并为这一改变命名。
+6. git push (第一次 push 会在浏览器中，弹出登录窗口，确认是否授权登录)
+
+## 问题
+
+在学习的过程中，也会遇到一些问题，这些问题我会放在这里加以汇总。
+
+### WSL2无法访问
+
+在第一章环境搭建的过程中，遇见了一个问题：我无法进入 WSL2 的环境中的进行编译。
+
+具体描述请见 [Issue 2](https://github.com/eiyen/OpenZeppelin-Learning/issues/2).
+
+### git push 命令无响应
+
+git push 命令无响应，可能是因为网络问题，也可能是因为个人信息没有填对。具体解决方案，可以参考 [Issue 3](https://github.com/eiyen/OpenZeppelin-Learning/issues/2).
