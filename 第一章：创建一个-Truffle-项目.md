@@ -1,4 +1,4 @@
-参考资料：[OpenZeppelin - Setting up a new project](https://docs.openzeppelin.com/learn/setting-up-a-node-project)
+> 参考资料：[OpenZeppelin - Setting up a new project](https://docs.openzeppelin.com/learn/setting-up-a-node-project)
 
 # 1. 学习思路
 
