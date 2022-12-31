@@ -1,1 +1,1 @@
-Welcome to the OpenZeppelin-Learning wiki!
+整篇文档参考的是 Openzepplin 的[官方文档](https://docs.openzeppelin.com/learn/)，根据文档从0到1搭建一个基于 Openzepplin 的项目。
