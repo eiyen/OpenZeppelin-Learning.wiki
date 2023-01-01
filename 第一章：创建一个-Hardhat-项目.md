@@ -5,7 +5,7 @@
 这一部分，主要是学习如何搭建一个 Truffle 项目的环境，主要思路如下：
 
 1. 搭建编程环境（node.js）。
-2. 初始化 Truffle 环境。
+2. 初始化 Hardhat 环境。
 3. 更新至代码仓库。
 
 # 2. 具体步骤
@@ -15,7 +15,7 @@
 1. 打开 VSCode.
 2. 创建项目文件：依次执行以下命令 `git clone <仓库地址>` 和 `cd OpenZepplin-Learning`.
 3. 检查 node 是否成功安装：输入命令 `node --version`，返回 `v16.17.0`.
-4. 初始化 Truffle: 输入命令 `npx truffle init` 自动安装 truffle 依赖包并初始化。
+4. 安装 hardhat: 输入命令 `npx install --save-dev hardhat` 自动安装 Hardhat 依赖包(该部分详见第二章)。
 5. 执行 git 系列命令
 
 ## 2.2 git 系列命令
