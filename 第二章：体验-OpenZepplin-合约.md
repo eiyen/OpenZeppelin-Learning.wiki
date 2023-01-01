@@ -12,12 +12,13 @@
 
 # 2. 实操
 
-一共需要写出4个合约，分别是：
+一共需要写出4个合约和1个配置文件，分别是：
 
 1. 基础合约 `Box.sol`；
 2. 授权合约 `Auth.sol`； 
 3. 使用授权合约的基础合约 `Auth-Box.sol`；
-4. 继承 OpenZepplin Ownable 的合约 `Ownable-Box.sol`。
+4. 继承 OpenZepplin Ownable 的合约 `Ownable-Box.sol`；
+5. 配置文件 `hardhat.config.js`。
 
 _**cm**_ 如果在实操代码的过程中，遇到不会的语法，可以先将其以 Issue 的形式记录下来，等到有需要时再去研究。
 
